@@ -1,0 +1,25 @@
+A software application calculates a person's age in different time units. The application receives the person's current age in years. 
+Write a program to convert the given age into months, weeks, and days. Assume that one year contains 12 months, 52 weeks, and 365 days.
+Display all three calculated values.
+Input Format
+A single integer representing the person's age in years.
+Output Format
+Display the age in months.
+Display the age in weeks.
+Display the age in days.
+
+code:
+a=int(input())
+m=a*12
+w=a*52
+y=a*365
+print(f"Age in Months: {m}")
+print(f"Age in Weeks: {w}")
+print(f"Age in Days: {y}")
+
+Sample Input 0
+25
+Sample Output 0
+Age in Months: 300
+Age in Weeks: 1300
+Age in Days: 9125

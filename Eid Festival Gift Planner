@@ -1,0 +1,19 @@
+During Eid, a family is preparing gift boxes for their relatives. In addition to the planned gifts, they also decide to prepare a few extra gift boxes.
+Determine the total number of gifts prepared and the overall cost based on the price of each gift.
+Input Format
+First input for num of relatives
+second input for extra gifts
+third input for price of each gift
+Output Format
+Execute the total gifts and total cost of the gifts
+
+code:
+a,e,p=map(int,input().split())
+print(f"Total gifts: {a+e}")
+print(f"Total cost: ${(a+e)*p}")
+
+Sample Input 0
+8 4 12
+Sample Output 0
+Total gifts: 12
+Total cost: $144

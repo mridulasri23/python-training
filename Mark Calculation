@@ -1,0 +1,33 @@
+John wants to know how to calculate the subject marks.could you please help him to learn marks calculation in programming.
+Input Format
+First input consists of String
+Second input consists of integer
+Third input consists of integer
+Fourth input consists of integer
+Fifth input consists of integer
+Sixth input consists of integer
+
+code:
+a=input()
+print(f"Name of the Student:{a}")
+b=int(input())
+c=int(input())
+d=int(input())
+e=int(input())
+f=int(input())
+x=int(b+c+d+e+f)
+print(f"Total marks:{x}")
+y=(x/5)
+print(f"Average marks:{y}")
+
+Sample Input 0
+John
+100
+99
+100
+100
+99
+Sample Output 0
+Name of the Student:John
+Total marks:498
+Average marks:99.6

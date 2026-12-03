@@ -1,0 +1,54 @@
+Dheena wants to know how the grading marks will works in education.could you please help him to learn the grading System. Note:-
+100=Grade is S
+90-99=Grade is A
+80-89=Grade is B
+70-79=Grade is C
+60-69=Grade is D
+50-59=Grade is E
+<50=Fail
+Get the subject marks from the user,then Find the average marks.Based on the average marks generate the Students grade marks.
+Input Format
+First input consists of String
+Second input consists of integer
+Third input consists of integer
+Fourth input consists of integer
+Fifth input consists of integer
+Sixth input consists of integer
+Output Format
+execute the total Marks,average marks and Grade Mark
+
+code:
+x = input()
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+e = int(input())
+m = a + b + c + d + e
+n = m / 5
+print(f"Name of the Student:{x}")
+print(f"Total Mark:{m}")
+print(f"Average Mark:{n}")
+if n == 100:
+    print("Grade Mark:S")
+elif n >= 90:
+    print("Grade Mark:A")
+elif n >= 80:
+    print("Grade Mark:B")
+elif n >= 70:
+    print("Grade Mark:C")
+elif n >= 60:
+    print("Grade Mark:D")
+
+Sample Input 0
+John
+100
+99
+100
+100
+99
+Sample Output 0
+Name of the Student:John
+Total Mark:498
+Average Mark:99.6
+Grade Mark:A

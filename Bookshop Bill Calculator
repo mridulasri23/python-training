@@ -1,0 +1,16 @@
+Imagine you are creating a program for a bookshop. Each book costs $10. You need to calculate the total cost for a customer based on the number
+of books they want to purchase. Write a C program to calculate the total bill. image
+
+Input Format
+One integer input
+Output Format
+Execute the final cost of the book
+
+code:
+a=int(input())
+print(f"The total cost is: ${a*10}")
+
+Sample Input 0
+25
+Sample Output 0
+The total cost is: $250

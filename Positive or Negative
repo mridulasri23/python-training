@@ -1,0 +1,21 @@
+Guna wants to know how to find whether the given values is positive or Negative.could you please help him to find the num type implements in programming
+Input Format
+one integer
+Output Format
+if the given num is 5,execute the statement is Positive
+if the given num is -5,execute the statement is Negative
+if the given num is 0,execute the statement is Zero.
+
+code:
+a=int(input())
+if a>0:
+  print(f"The Given Number {a} is Positive.")
+elif a<0:
+  print(f"The Given Number {a} is Negative.")
+else:
+  print(f"The Given Number {a} is Zero.")
+
+Sample Input 0
+7
+Sample Output 0
+The Given Number 7 is Positive.

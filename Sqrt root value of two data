@@ -1,0 +1,15 @@
+Write the program to find the sqrt root value of two integer data and the data into float format.
+Input Format
+Two Integer
+
+code:
+import math
+a, b = map(int, input().split())
+x = math.sqrt(float(a))
+y = math.sqrt(float(b))
+print(f"{x:.2f} {y:.2f}")
+
+Sample Input 0
+3 4
+Sample Output 0
+1.73 2.00

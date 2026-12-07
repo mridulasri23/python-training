@@ -1,0 +1,21 @@
+Given a pair of positive integers m and n, write a program to smartly affix zeroes, while printing the numbers from m to n.
+Input Format
+Input consists of two integers.
+Constraints
+(m < n; 0 < m < 999; 1 < n < = 999),
+Output Format
+Execute the range value, and add it with affix zeros(depending on the digit's range values)
+
+code:
+m = int(input())
+n = int(input())
+digits = len(str(n))
+for i in range(m, n + 1):
+    print(str(i).zfill(digits), end=" ")
+
+Sample Input 1
+5
+10
+Sample Output 1
+05 06 07 08 09 10
+

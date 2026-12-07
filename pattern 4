@@ -1,0 +1,24 @@
+Write a program to execute the Pattern.
+Input Format
+Input consists single Integer.
+Output Format
+Execute the pattern
+
+code:
+n=int(input())
+for i in range(n):
+    for j in range(n):
+        if i == j or i + j == n - 1:
+            print("*", end="")
+        else:
+            print(" ", end="")
+    print()
+
+Sample Input 0
+5
+Sample Output 0
+*   *
+ * *
+  *
+ * *
+*   *

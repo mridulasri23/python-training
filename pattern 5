@@ -1,0 +1,26 @@
+Write a program to execute the Pattern.
+Input Format
+Input consists single Integer.
+Output Format
+Execute the Pattern.
+
+code:
+n = int(input())
+
+for i in range(2*n-1):
+    for j in range(2*n-1):
+        if j == abs(n-1-i) or j == 2*n-2-abs(n-1-i):
+            print("*", end="")
+        else:
+            print(" ", end="")
+    print()
+
+Sample Input 0
+3
+Sample Output 0
+
+  *
+ * *
+*   *
+ * *
+  *

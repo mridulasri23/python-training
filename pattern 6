@@ -1,0 +1,27 @@
+Write the program to execute the pattern.
+Input Format
+Input consists of Single integer.
+Output Format
+Execute the Pattern.
+
+code:
+n = int(input())
+for i in range(n):
+    print(" " * i, end="")
+    if i == 0:
+        print("*" * (2*n - 1))
+    else:
+        print("*", end="")
+        print(chr(64 + i) * (2*n - 2*i - 3), end="")
+        print("*" if i != n-1 else "")
+
+Sample Input 0
+7
+Sample Output 0
+*************
+ *AAAAAAAAA*
+  *BBBBBBB*
+   *CCCCC*
+    *DDD*
+     *E*
+      *

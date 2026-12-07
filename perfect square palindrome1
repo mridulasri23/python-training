@@ -1,0 +1,25 @@
+Given an integer N, find the smallest integer greater than N that is both a perfect square and a palindrome.
+A perfect square is a number obtained by multiplying an integer by itself.
+A palindrome is a number that reads the same forward and backward.
+Print the smallest number satisfying both conditions.
+Input Format
+A single integer N.
+Output Format
+Print the smallest perfect square palindrome greater than N.
+
+code:
+n = int(input())
+i = 1
+while True:
+    square = i * i
+    if square > n:
+        s = str(square)
+        if s == s[::-1]:
+            print(square)
+            break
+    i += 1
+
+Sample Input 0
+500
+Sample Output 0
+676

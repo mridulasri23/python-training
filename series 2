@@ -1,0 +1,16 @@
+Riya wants to clear the logical Reasoning in the Placement.she has a doubt in the topic of series number.
+She didn't to how to execute the series number and how to calculate it.Could you please help her to implements the program.
+Input Format
+input consists of one integer.
+Output Format
+Execute the series of numbers.
+
+n = int(input())
+print(f"Number series from 1 to {n} is", end=" ")
+for i in range(1, n + 1):
+    print(i * 2, end=" ")
+
+Sample Input 0
+5
+Sample Output 0
+Number series from 1 to 5 is 2 4 6 8 10

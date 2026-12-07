@@ -1,0 +1,19 @@
+Write a program to delete the vowels in the given string and display the string without vowels.
+Input Format
+Input consists of String1 and string2.
+Output Format
+Output Consists of Statements.
+
+code:'
+s = input()
+result = ""
+for ch in s:
+    if ch not in "aeiouAEIOU":
+        result += ch
+print(result)
+
+
+Sample Input 0
+face
+Sample Output 0
+fc

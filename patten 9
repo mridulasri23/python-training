@@ -1,0 +1,22 @@
+Write a program to execute the pattern.
+Input Format
+Input consists of one Integer.
+Output Format
+Display the pattern.
+
+code:
+
+n = int(input())
+num = 1
+for i in range(n):
+    for j in range(n):
+        print(f"{num:02d}", end="\t")
+        num += 1
+    print()
+
+Sample Input 0
+3
+Sample Output 0
+01    02    03
+04    05    06
+07    08    09

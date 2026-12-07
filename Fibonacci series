@@ -1,0 +1,31 @@
+Write the program to calculate the sum of the Fibonacci series between the range of the two values.
+The n is the start of the range value and m is the end of the range value. Finally, return the sum of the range value of the Fibonacci Series.
+Input Format
+Input consists of two integers.
+Constraints
+N is greater than equal to one and lesser than equal to 20
+M is greater than equal to one and lesser than equal to 20
+Output Format
+The sum of the range value.
+If the constraints are more than the input print the statement is "Invalid Input".
+
+code:
+n = int(input())
+m = int(input())
+if n < 1 or n > 20 or m < 1 or m > 20:
+    print("Invalid Input")
+else:
+    a = 0
+    b = 1
+    total = 0
+    for i in range(1, m + 1):
+        if i >= n:
+            total += a
+        a, b = b, a + b
+    print(f"The Sum of Fibonacci value is {float(total)}")
+
+Sample Input 0
+3
+5
+Sample Output 0
+The Sum of Fibonacci value is 6.0

@@ -1,0 +1,27 @@
+Geetha wants the know the best leaders in the given list.There is some condition to find the best leaders. Each leader has a score on their performance. 
+Just take the score of the leader in reverse order and take the first score that compare with the other one who has the maximum score of the first one.
+Now take the current maximum score as the best leader score same as compared with the others.
+Explanation: arr={16,17,4,7,3,5,2} First take the last element from the list 2,When taking the score of 2 that compare with other,5 is the maximum of 2 Now the current maximum of score is 5,When taking the score of 5 that compare with other,7 is maximum of 5. Now the current maximum of score is 7,when taking the score of 7 that compare with other,17 is maximum of 7.
+Then finally the best Leader scores are {2,5,7,17}
+Input Format
+First Input corresponds as no of leaders. Second input corresponds as score of the each leader.
+Output Format
+Find the best leaders score.
+
+code:
+n = int(input())
+arr = list(map(int, input().split()))
+max_val = arr[-1]
+leaders = [max_val]
+for i in range(n-2, -1, -1):
+    if arr[i] > max_val:
+        max_val = arr[i]
+        leaders.append(max_val)
+leaders.sort()
+print("The Best Leaders are", *leaders)
+
+Sample Input 0
+7
+16 17 7 4 5 3 2
+Sample Output 0
+The Best Leaders are 2 3 5 7 17

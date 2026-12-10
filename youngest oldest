@@ -1,0 +1,33 @@
+The Pan Am 73 flight from Bombay to New York en route to Karachi and Frankfurt was hijacked by a few Palestinian terrorists at the Karachi International Airport.
+The senior flight purser Neerja Banhot had to wither her fear and start evacuating the passengers on board. She pleaded the hijackers
+to release the oldest and the youngest person in the aircraft. Heeding to her plea the chief of the hijacker agreed to let go the oldest and the youngest. 
+Given the ages of the passengers find the oldest and the youngest.
+Input Format
+The first line of input consists of an integer n, corresponding to the number of passengers in the aircraft.
+The next line consists of the age of passengers separated by a space.
+Output Format
+The output prints the youngest and oldest separated by a space.
+Print Invalid Input if n or any one of the ages is negative.
+
+code:
+n = int(input())
+arr = list(map(int, input().split()))
+if n < 0 or any(i < 0 for i in arr) or len(arr) != n or n == 0:
+    print("Invalid Input")
+else:
+    youngest = arr[0]
+    oldest = arr[0]
+    for i in arr:
+        if i < youngest:
+            youngest = i
+        if i > oldest:
+            oldest = i
+    print("Youngest=" + str(youngest))
+    print("Oldest=" + str(oldest))
+
+Sample Input 0
+5
+18 17 19 12 16
+Sample Output 0
+Youngest=12
+Oldest=19

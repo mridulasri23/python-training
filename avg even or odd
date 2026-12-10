@@ -1,0 +1,28 @@
+Write a program to count the number of even and odd elements in an array.
+Input Format
+Input consists of 1 integer and 1 array.
+Integer corresponds to the size of the array.
+Output Format
+The output consists of integers
+
+code:
+n = int(input())
+odd = 0
+even = 0
+for i in range(n):
+    num = int(input())
+    if num % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print("Odd:", odd)
+print("Even:", even)
+
+Sample Input 0
+3
+1
+2
+3
+Sample Output 0
+Odd: 2
+Even: 1

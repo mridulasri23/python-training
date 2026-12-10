@@ -1,0 +1,32 @@
+Given an array arr[], the task is to find the count of array elements whose perfect square are already present in the array.
+and find the sum of all the perfect square elements present in the array.
+Input Format
+First input Corresponds to the array size. Second input Corresponds to the array elements.
+Output Format
+Find the count of perfect square and sum of the perfect square values.
+
+code:
+import math
+n = int(input())
+arr = list(map(int, input().split()))
+count = 0
+total = 0
+squares = []
+for i in arr:
+    if i >= 0:
+        root = int(math.sqrt(i))
+        if root * root == i:
+            squares.append(i)
+            count += 1
+            total += i
+print("The Perfect Square Values are", *squares)
+print("The Number of Perfect Squares are", count)
+print("The Sum of Perfect Square is", total)
+
+Sample Input 0
+6
+1 2 3 4 5 9
+Sample Output 0
+The Perfect Square Values are 1 4 9
+The Number of Perfect Squares are 3
+The Sum of Perfect Square is 14

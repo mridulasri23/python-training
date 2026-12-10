@@ -1,0 +1,34 @@
+Write a program to find the maximum element in an array.
+Input Format
+Input consists of 1 integer and 1 array. Integer corresponds to the size of the array.
+Output Format
+Find max value in the array.
+
+code:
+n = int(input())
+arr = []
+for i in range(n):
+    arr.append(int(input()))
+maximum = arr[0]
+for i in arr:
+    if i > maximum:
+        maximum = i
+print("Max=" + str(maximum))
+
+Sample Input 0
+4
+67
+33
+89
+45
+Sample Output 0
+Max=89
+Sample Input 1
+7
+9
+14
+23
+2
+11
+4
+6

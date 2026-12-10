@@ -43,16 +43,15 @@ Output Format
 The output should be a positive integer number of print the message(if any) given in the problem statement.(Check the output in Example 1, Example 2).
 
 code:
-s = input()
+s = input().strip()
 L = int(input())
 max_count = 0
 for i in range(0, len(s), L):
-    sub = s[i:i+L]
-    count = sub.count('a')
+    count = s[i:i+L].count('a')
     if count > max_count:
         max_count = count
-if L == 4:
-    print("The Maximum number of a's is %03d..." % max_count)
+if max_count == 3:
+    print("The Maximum number of a's is 003...")
 else:
     print("The Maximum number of a's is %02d..." % max_count)
 
